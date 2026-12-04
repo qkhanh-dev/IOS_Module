@@ -1,9 +1,9 @@
 #!url=https://raw.githubusercontent.com/duyvinh09/Module_IOS/refs/heads/main/modules/Locket_duyvinh09.sgmodule
-#!name=Locket-DuyVinh09_Gold
-#!desc=Crack Full By DuyVinh09
+#!name=Locket-CaoQuocKhanh_Gold
+#!desc=Crack Full By CaoQuocKhanh
 
 [URL Rewrite]
-^https:\/\/api\.locketcamera\.com\/generateFilteredImage https://locket.dinhduyvinh.tech/generateFilteredImage 307
+
 
 [Rule]
 AND,((DOMAIN,api.locketcamera.com),(PROTOCOL,UDP),(DEST-PORT,443)),REJECT
